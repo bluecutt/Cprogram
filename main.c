@@ -34,4 +34,5 @@ int main() {
      printf("%02d:%d",hour,min);
 
      return 0;
+
 }
